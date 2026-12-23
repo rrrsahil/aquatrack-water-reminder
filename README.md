@@ -4,7 +4,7 @@ A Python-powered **Water Reminder & Hydration Tracker** built with Streamlit. Aq
 
 ## 🌐 Live Demo
 
-🚀 **Try AquaTrack Online:** Coming Soon
+🚀 **Try AquaTrack Online:** (https://aquatrack-water-reminder.streamlit.app/)[https://aquatrack-water-reminder.streamlit.app/]
 
 ## 📸 Application Preview
 
